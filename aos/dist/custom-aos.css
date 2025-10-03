@@ -1,0 +1,4 @@
+/* Transition par défaut de 1s */
+[data-aos] {
+  transition: transform .6s ease;
+}

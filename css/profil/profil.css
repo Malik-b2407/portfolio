@@ -1,0 +1,185 @@
+
+#presentation .about-me h2 {
+    font-size: var(--fs-24);
+    margin-bottom: 5px;
+}
+
+#presentation .about-me .info > * > h3 {
+    font-size: var(--fs-18);
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+#presentation .about-me .graduate {
+    margin-block: clamp(10px, 2vw, 30px);
+}
+
+#presentation .about-me .graduate h3 {
+    font-size: var(--fs-18);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+#presentation .graduate .grades-list {
+    display: flex;
+    flex-direction: column;
+    margin-inline: auto;
+    gap: clamp(10px, 2vw, 20px);
+    justify-content: center;
+}
+
+#presentation .graduate .grades-list .grade {
+    background-color: var(--black-dark);
+    border: var(--border-global);
+    border-radius: 6px;
+    padding: clamp(5px, 1vw, 10px);
+}
+
+#presentation .graduate .grades-list .grade .logo {
+    width: clamp(50px, 20%, 80px);
+    aspect-ratio: 1;
+    min-width: 60px;
+}
+
+#presentation .graduate .grades-list .grade .logo img {
+    width: 100%;
+    object-fit: contain;
+}
+
+#presentation .graduate .grades-list .grade {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+#presentation .about-me .job {
+    margin-left: 10px;
+    margin-bottom: clamp(10px, 2vw, 30px);
+}
+
+#presentation .about-me .job h3 {
+    font-size: var(--fs-16);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+#presentation .about-me .soft-skill .double-list {
+    display: flex;
+    gap: clamp(10px, 5vw, 40px);
+}
+#presentation .about-me .soft-skill .double-list ul {
+    width: clamp(120px, 50%, 200px);
+    display: flex;
+    flex-direction: column;
+    background-color: var(--black-dark);
+    border: var(--border-global);
+    border-radius: 6px;
+    gap: clamp(5px, 1vw, 10px);
+    margin-block: clamp(5px, 1vw, 10px);
+}
+#presentation .about-me .soft-skill .double-list ul li {
+    display: inline-flex;
+    font-weight: 500;
+    font-size: var(--fs-16);
+}
+
+#presentation .about-me .info .lang-skill {
+    display: flex;
+    gap: clamp(10px, 5vw, 40px);
+}
+
+#presentation .about-me .lang-skill .card,
+#presentation .about-me .soft-skill .double-list ul {
+    width: clamp(120px, 50%, 200px);
+    border: var(--border-global);
+    border-radius: 6px;
+    padding: clamp(5px, .5vw, 20px);
+    background-color: var(--black-dark);
+}
+
+#presentation .about-me .lang-skill .card .flag {
+    width: 100%;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+#presentation .about-me .lang-skill .card .level {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+#presentation .about-me .lang-skill .card .level .level-bar {
+    width: 100%;
+    height: 10px;
+    border: var(--border-global);
+    border-radius: 5px;
+    background-color: var(--black);
+    overflow: hidden;
+}
+#presentation .about-me .lang-skill .card .level-progress {
+    height: 100%;
+    border-radius: 5px;
+    background: linear-gradient(30deg, var(--font-purple), var(--blue));
+}
+#presentation .about-me .lang-skill .card.fr .level-progress {
+    width: 95%;
+}#presentation .about-me .lang-skill .card.uk .level-progress {
+    width: 75%;
+}
+
+#presentation .about-me .lang-skill .card .level .level-text {
+    font-size: var(--fs-14);
+    text-align: center;
+    font-weight: 500;
+}
+
+#presentation .about-me .info .lang-skill img {
+    width: 100%;
+}
+
+#presentation .status {
+    margin-top: 2vw;
+}
+
+#presentation .status h3 + h4 {
+    font-size: var(--fs-18);
+    font-weight: 600;
+    margin-inline-start: 15px;
+}
+
+#presentation .status .cv {
+    margin-block: 2vw;
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    gap: 1vw;
+}
+
+#presentation .status .cv h4 {
+    font-size: var(--fs-16);
+}
+
+#presentation .status .image-cv {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 4px;
+}
+#presentation .status .image-cv img {
+    width: 100%;
+}
+
+#presentation .status .cv .download {
+    display: flex;
+    justify-content: center;
+}
+
+#presentation .status .cv .download a {
+    padding: 4px;
+    font-weight: 500;
+}
+#presentation .status .cv .download a:hover {
+    transform: scale(1.05);
+}

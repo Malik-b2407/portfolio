@@ -1,0 +1,72 @@
+#fixed-bar {
+    background-color: var(--black-dark);
+    border-top: .1px solid var(--border-gray);
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: var(--z-index-fixed-bar);
+}
+
+#fixed-bar .container {
+    display: flex;
+    justify-content: space-between;
+    padding: 3px;
+    margin-inline: 5px;
+}
+
+#fixed-bar .right > ul {
+    display: flex;
+    gap: 10px;
+}
+
+#fixed-bar .right ul li.live-server * {
+    color: var(--yellow);
+}
+
+#fixed-bar .right ul li.live-server span {
+    font-size: calc(var(--fs-12) - 1px);
+}
+
+
+#fixed-bar #selectedLangBtn {
+    cursor: pointer;
+}
+#fixed-bar #selectedLangBtn:hover {
+    background-color: var(--border-gray);
+}
+
+#fixed-bar #selectedLangBtn::before {
+    content: '{}\00a0';
+}
+
+#fixed-bar .right .lang-dropdown {
+    position: relative;
+}
+
+#fixed-bar #langList {
+    position: absolute;
+    background-color: var(--black-dark);
+    bottom: calc(100% + 3px);
+    left: -2px;
+    right: -2px;
+    border: var(--border-global);
+    border-bottom: none;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    box-shadow: 0 0 5px #0006;
+
+    display: none;
+}#fixed-bar #langList.show {
+    display: block;
+}
+
+#fixed-bar #langList li {
+    padding: 7px;
+    margin-inline: auto;
+    cursor: pointer;
+}
+
+#fixed-bar #langList li:hover {
+    background: var(--border-gray);
+}

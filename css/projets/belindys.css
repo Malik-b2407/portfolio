@@ -1,0 +1,66 @@
+#projet-pro .belindys .open-iframe {
+    position: absolute;
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    font-weight: 600;
+    font-size: var(--fs-16);
+    background: #0007;
+    backdrop-filter: blur(2px);
+}
+
+#projet-pro .belindys .iframe-box {
+    --head-size: 30px;
+    --border-size: 10px;
+    position: fixed;
+    overflow: hidden;
+    box-sizing: border-box;
+    background-color: var(--black-dark);
+    width: 100vw;
+    height: 100vh;
+    top: -100vh;
+    left: 0;
+    transition: var(--transition-10);
+    z-index: var(--z-index-iframe);
+    border-top: var(--border-size) solid var(--black-dark);
+}
+
+#projet-pro .belindys .iframe-box.open {
+    top: 0;
+}
+
+#projet-pro .belindys .iframe-box .head-bar {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    height: var(--head-size);
+}
+
+#projet-pro .belindys .iframe-box .head-bar .close-iframe {
+    margin-left: auto;
+    margin-block: auto;
+    padding-right: 2vw;
+    cursor: pointer;
+}
+
+#projet-pro .belindys .iframe-box .iframe-border {
+    width: 100%;
+    height: calc(100% - var(--head-size));
+    max-height: 100%;
+    border-radius: 8px;
+    border: var(--border-global);
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+#projet-pro .belindys .iframe-box iframe {
+    display: block;
+    border: none;
+    width: 100%;
+    height: 100%;
+    max-height: 100%;
+}

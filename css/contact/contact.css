@@ -1,0 +1,113 @@
+
+#contact .container .link .title {
+    display: flex;
+    justify-content: center;
+}
+
+#contact .container .link h2 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+#contact .link ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#contact .link ul li a {
+    margin-inline: auto;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    background-color: var(--black-dark);
+    border: var(--border-global);
+    padding: 8px;
+    border-radius: 4px;
+}
+#contact .link ul li a:hover {
+    transform: scale(1.02);
+}
+
+#contact .link ul li * {
+    font-size: var(--fs-16);
+}
+
+#contact .link ul li i {
+    font-size: var(--fs-18);
+}
+#contact .link ul li:first-child i,
+#contact .link ul li:first-child a:hover,
+#contact .link ul li:first-child a:focus {
+    color: var(--blue);
+}
+#contact .link ul li:last-child i,
+#contact .link ul li:last-child a:hover,
+#contact .link ul li:last-child a:focus {
+    color: var(--orange);
+}
+
+#contact .container .link h3 {
+    margin-left: 20px;
+}
+
+#contact .form form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#contact .form form h2 {
+    margin-bottom: 15px;
+}
+
+#contact .form form input,
+#contact .form form textarea {
+    --clamp: clamp(250px, 80%, 500px);
+    width: var(--clamp);
+    padding: calc(var(--fs-12) / 5);
+    margin-block: calc(var(--fs-12) / 2);
+    background-color: var(--black-dark);
+    border: var(--border-global);
+    color: var(--white);
+    margin: 8px 0;
+    padding: 5px;
+}
+
+#contact .form input:focus,
+#contact .form textarea:focus {
+    outline: 1px solid var(--blue);
+}
+
+#contact .form form 
+
+#contact .form form textarea {
+    min-width: var(--clamp);
+    max-width: var(--clamp);
+}
+
+#contact .form .button {
+    cursor: pointer;
+    border-radius: 3px;
+    margin-top: 10px;
+    padding: 8px;
+    min-width: 10%;
+    font-weight: 600;
+}
+#contact .form button:hover {
+    transform: scale(1.05);
+}
+
+#contact .form form textarea {
+    max-width: var(--clamp);
+    min-width: var(--clamp);
+}
+
+@media screen and (max-width: 900px) {
+    #contact .container .link,
+    #contact .container .form
+     {
+        width: 80%;
+    }
+}
